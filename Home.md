@@ -33,5 +33,7 @@ Weather Wizard offers a user-friendly way to present weather information in mobi
 Issues
 The Search Location page is faulty, and in order to access it you must click the button twice.
 
+In order to complete this project i used resources such as the moodle page, ionic framework/css info and forums.
+
 Amy Mcevoy - G00413220
 
